@@ -1,0 +1,6 @@
+{
+  "name": "Empire SMP Portal",
+  "description": "Official Portal for Empire SMP players: buy ranks, purchase claim blocks and in-game items, coordinate teams, manage land claims, and chat with our AI Guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
